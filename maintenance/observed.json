@@ -1,0 +1,2273 @@
+{
+  "{\"kind\": \"endpoint\", \"url\": \"https://aa-mcp.adobe.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://accounts.mcp.digitalocean.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://agent.thoughtspot.app/mcp?api-version=2026-05-01\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://agentic-testnet-mcp.hedera.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://ai.gotenzo.com/mcp/\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://ai.thirdbridge.com/mcp/sse\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://ai.todoist.net/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://analysis.mcp.cloudinary.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api-mcp.coinglass.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api-mcp.imagekit.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api-ssl.bitly.com/v4/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.1inch.com/mcp/protocol\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.actively.ai/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.alpaca.markets/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.arcjet.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.braintrust.dev/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.brex.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.canny.io/api/mcp/v1\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.capacities.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.checklyhq.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.clay.com/v3/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.clockify.me/mcp-server/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.confluent.cloud/mcp/v1\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.crisp.chat/mcp/\"}": {
+    "http": 406,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.cryptorank.io/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.dashboard.plaid.com/mcp/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.descript.com/v2/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.devexpress.com/mcp/docs\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.dune.com/mcp/v1\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.eu1.fullstory.com/mcp/fullstory\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.everhour.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.excalidraw.com/api/v1/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.fathom.ai/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.fireflies.ai/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.fiscal.ai/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.fullstory.com/mcp/fullstory\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.gatemcp.ai/mcp/docs\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.gatemcp.ai/mcp/info\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.gatemcp.ai/mcp/news\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.getzep.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.githubcopilot.com/mcp/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.harvestapp.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.hebbia.ai/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.heptabase.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.hibob.com/ai-mcp-public/mcp/public\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.inngest.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.meetcampfire.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.motherduck.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.nuclino.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.onesignal.com/mcp/oauth\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.outreach.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.picsart.com/gen-ai/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.read.ai/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.ref.tools/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.santiment.net/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.scite.ai/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.seranking.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.skywatch.co/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.slite.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.smith.langchain.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.streak.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.sunsama.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.tally.so/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.tella.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.us.elevenlabs.io/v1/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.wistia.com/mcp/api\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.xata.tech/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.you.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://api.you.com/mcp?profile=free\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://app.brighthire.ai/mcp/v1/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://app.eraser.io/api/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://app.formbricks.com/api/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://app.fyxer.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://app.hex.tech/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://app.lemlist.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://app.midpage.ai/mcp/v3\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://app.ranked.ai/api/mcp/sse\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://app.rfpio.com/oa/v1/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://app.tryordinal.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://app.visily.ai/api/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://asset-management.mcp.cloudinary.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://assistant.knowify.com/api/v2/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://bais.balsamiq.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://bindings.mcp.cloudflare.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://bugsnag.mcp.smartbear.com/mcp\"}": {
+    "http": 400,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://build.avax.network/api/mcp\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://builds.mcp.cloudflare.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://callbacks.omniapp.co/callback/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://charts.basedash.com/api/public/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://circleback.ai/api/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://cja-mcp.adobe.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://cloud.langfuse.com/api/public/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://cms.mcp.opal.optimizely.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://cockroachlabs.cloud/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://coda.io/apis/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://connect.maze.co/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://cubecloud.dev/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://data.alpaca.markets/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://deepnote.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://dev.moonpay.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://developers.zerion.io/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://devtools-mcp.imagekit.io/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://dispatch.replay.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://docs.cdp.coinbase.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://docs.crossmint.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://docs.daloopa.com/mcp\"}": {
+    "http": 403,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://docs.fish.audio/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://docs.googleapis.com/v1/\"}": {
+    "http": 400,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://docs.hedera.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://docs.livekit.io/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://docs.mcp.cloudflare.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://docs.phantom.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://docs.privy.io/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://docs.redpanda.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://docs.tatum.io/mcp\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://docs.tavus.io/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://dovetail.com/api/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://droplets.mcp.digitalocean.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://environment-config.mcp.cloudinary.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://fellow.app/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://gate.crawl4ai.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://gateway.demandbase.com/mcp/servers/db-mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://gitlab.com/api/v4/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://govtribe.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://happenstance.ai/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://home.tana.inc/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://huggingface.co/mcp?login\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://influxdb-docs.mcp.kapa.ai\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://kfinance.kensho.com/integrations/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://knowledge-mcp.global.api.aws\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://learn.microsoft.com/api/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://marketer.sitecorecloud.io/mcp/marketer-mcp-prod\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp-api-01.makeupar.com/mcp/beauty\"}": {
+    "http": 406,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp-api-01.makeupar.com/mcp/creators\"}": {
+    "http": 406,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp-api-01.makeupar.com/mcp/fashion\"}": {
+    "http": 406,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp-data.cryptohopper.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp-eu-svc.fibery.io/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp-sandbox.productive.io\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp-server.egnyte.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp-server.signnow.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp-universal.conductor.com/mcp/v3\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.aave.com\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.agentmail.to/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.agilitycms.com/api/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.ai.pulumi.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.ai.teamwork.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.airtable.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.airwallex.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.aiven.live/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.akiflow.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.alchemy.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.algolia.com/1/docsearch/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.algolia.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.allium.so\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.ankr.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.ankr.com/rpc\"}": {
+    "http": 400,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.api.coingecko.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.api.getguru.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.apify.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.apollo.io/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.app.carta.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.appsflyer.com/auth/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.appwrite.io/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.asana.com/v2/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.ashbyhq.com/mcp/v1\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.atlassian.com/v1/mcp/authv2\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.attio.com/mcp\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.avaza.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.axiom.co/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.beehiiv.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.betterstack.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.bird.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.birdeye.so/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.bitquery.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.blockscout.com/mcp\"}": {
+    "http": 406,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.box.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.brand24.com/v1/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.braze.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.brevo.com/v1/brevo/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.brightdata.com/mcp\"}": {
+    "http": 400,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.browserless.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.browserstack.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.buffer.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.buildkite.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.cal.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.calendly.com\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.canva.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.cbinsights.com/\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.chainstack.com/mcp\"}": {
+    "http": 406,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.circleci.com/v1/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.clerk.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.clickhouse.cloud/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.clickup.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.close.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.cloudflare.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.coinmarketcap.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.coinpaprika.com/streamable-http\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.coinstats.app/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.cometchat.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.commonroom.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.consensus.app/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.contentful.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.context7.com/mcp/oauth\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.coresignal.com/mcp/v2\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.coupler.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.courier.com\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.craft.do/my/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.crowdin.com/mcp/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.crypto.com/market-data/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.cryptoquant.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.customer.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.daloopa.com/server/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.dartai.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.dataforseo.com/v3/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.deepwiki.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.descope.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.devcycle.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.dexpaprika.com/streamable-http\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.docs.astro.build/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.domotz.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.dropbox.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.duda.co/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.etherscan.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.eu.intercom.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.eu.nylas.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.exa.ai/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.expo.dev/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.factset.com/content/v1\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.fal.ai/mcp\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.featurebase.app\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.financialdatasets.ai/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.firecrawl.dev/v2/mcp-oauth\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.folk.app/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.freshworks.dev/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.gainium.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.gainium.io/read\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.gitbook.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.glassnode.com\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.gorgias.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.granola.ai/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.hellobonsai.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.helpscout.net/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.heygen.com/mcp/v1/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.higgsfield.ai/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.honeycomb.io/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.hostinger.com\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.hygraph.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.ideogram.ai/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.incident.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.infobip.com/account-management\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.infobip.com/email\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.infobip.com/people\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.infobip.com/search\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.infobip.com/sms\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.infobip.com/voice\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.infobip.com/whatsapp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.instantly.ai/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.intercom.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.jam.dev/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.jina.ai/v1\"}": {
+    "http": 406,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.jotform.com/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.justcall.host/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.kagi.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.kittl.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.klaviyo.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.knock.app/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.launchdarkly.com/mcp/launchdarkly\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.linear.app/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.linearb.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.logrocket.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.lokalise.com/mcp/project-management\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.lokalise.com/mcp/software-development\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.loops.so\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.lottiefiles.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.lovable.dev\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.lucid.app/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.magnific.com\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.mail.superhuman.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.mailerlite.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.make.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.mapbox.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.marcopolo.dev\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.mem.ai/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.mem0.ai/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.mercury.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.messari.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.miro.com/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.missiveapp.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.monday.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.morningstar.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.mux.com\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.nansen.ai/ra/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.neon.tech/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.notion.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.novu.co/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.onlyoffice.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.otter.ai/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.paddle.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.pagerduty.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.particl.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.paypal.com/sse\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.photoroom.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.picsart.io/v1\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.pipedrive.ai/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.plain.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.platform.censys.io/platform/mcp/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.polar.sh/mcp/polar-mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.polar.sh/mcp/polar-sandbox\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.posthog.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.postman.com/minimal\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.prisma.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.prismic.io/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.productboard.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.productive.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.pscale.dev/mcp/planetscale\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.pumble.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.quartr.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.railway.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.ramp.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.ramp.com/ramp-data/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.reclaim.ai\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.recraft.ai/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.recurly.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.remote-sandbox.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.remote.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.render.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.replicate.com/sse\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.resend.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.rootly.com/mcp-codemode\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.rudderstack.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.runwayml.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.sandbox.airwallex.com/developer\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.sandbox.airwallex.com/docs\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.sanity.io\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.semrush.com/v2/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.sentry.dev/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.serpstat.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.services.biorender.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.shortcut.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.similarweb.com\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.slack.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.socket.dev/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.solana.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.squareup.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.storyblok.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.stripe.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.stytch.dev/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.supabase.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.surrealdb.com\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.survicate.com/\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.svelte.dev/mcp\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.tallyfy.com/\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.tavily.com/mcp/\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.tenderly.co/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.tigerdata.com/docs\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.tokenterminal.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.tomtom.com/maps\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.trustwallet.com/tws\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.twilio.com/docs\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.us.greenhouse.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.us.nylas.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.usepylon.com/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.vantage.sh/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.vapi.ai/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.vercel.com\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.waldo.fyi/strategy\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.webexapis.com/mcp/vidcast\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.webexapis.com/mcp/webex-meeting\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.webexapis.com/mcp/webex-messaging\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.webexapis.com/mcp/workspaces\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.webflow.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.whimsical.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.windsor.ai/\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.wingify.ai/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.withwandb.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.wix.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.workfront.adobe.com/mcp/v1/workfront\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.workos.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.zapier.com/api/v1/connect\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.zoom.us/mcp/canvas/streamable\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.zoom.us/mcp/chat/streamable\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.zoom.us/mcp/meeting/streamable\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.zoom.us/mcp/revenue_accelerator/streamable\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.zoom.us/mcp/tasks/streamable\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.zoom.us/mcp/whiteboard/streamable\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp.zoom.us/mcp/zoom/streamable\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mcp2.readwise.io/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://mediaflows.mcp.cloudinary.com/v2/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://netlify-mcp.netlify.app/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://nuxt.com/mcp\"}": {
+    "http": 406,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://observability.mcp.cloudflare.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://paddlehq.mcp.kapa.ai\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://paper-api.alpaca.markets/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://phoenix.hginsights.com/api/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://prefect.fastmcp.app/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://public-api.wordpress.com/wpcom/v2/mcp/v1\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://raven.stellar.org/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://redis.io/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://relume-library-mcp.relume.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://replit-mcp.com/server/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://sandbox-mcp.paddle.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://server.mcp.kustomerapp.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://services.leadconnectorhq.com/mcp/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://services.wolfram.com/api/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://sheets.googleapis.com/v4/\"}": {
+    "http": 400,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://slides.googleapis.com/v1/\"}": {
+    "http": 400,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://structured-metadata.mcp.cloudinary.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://swagger.mcp.smartbear.com/mcp\"}": {
+    "http": 400,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://targetmcp.adobe.io/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://us.mcp.konghq.com/\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://vast.blueskyapi.com/mtnewswires/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://web.timingapp.com/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://wisdom-api.enterpret.com/server/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://workiq.svc.cloud.microsoft/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://www.assemblyai.com/docs/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://www.cogedim.com/mcp\"}": {
+    "http": 200,
+    "status": "reachable"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://www.microsoft.com/releasecommunications/mcp\"}": {
+    "http": 405,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://www.taskade.com/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://www.veed.io/api/v1/mcp\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://zoho-crm-automation-60065097786.zohomcp.in/mcp/c139be028c224f75a9077e6473a62f3b/message\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://zoho-crm-data-insights-60065097786.zohomcp.in/mcp/d17dfe13292e0414a929516bb8f8e797/message\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://zoho-crm-data-operations-60065097786.zohomcp.in/mcp/fe46ddbc48fec3713c8754cea8ec9ac5/message\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"endpoint\", \"url\": \"https://zoho-crm-module-customization-60065097786.zohomcp.in/mcp/8057776f5d548a33b892c533d4278d17/message\"}": {
+    "http": 401,
+    "status": "auth-or-protocol-required"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"Alation/alation-plugins\"}": {
+    "revision": "c61dee3d76c059ac17e260149e444b2719a8f482"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"Asana/cursor-marketplace-plugin\"}": {
+    "revision": "caf02337846594b6af5221ea5165c1dd0d273d9b"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"Bitget-AI/agent-mcp\"}": {
+    "revision": "486a7c5b2769e452bc7d3b39337cb6d3f9b1a0d3"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"ChromeDevTools/chrome-devtools-mcp\"}": {
+    "revision": "09ccf1c00bcbe3fa8d4d89fd1313c6cca69bc0e9"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"CircleCI-Public/circleci-cli\"}": {
+    "revision": "56ca034e3090d744f20029ad0aefa4a1b25ae84c"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"ClickHouse/agentic-data-stack\"}": {
+    "revision": "8da0a6b463f8462f9f63a8f3b4e8e4da85670b70"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"Coresignal-com/coresignal-mcp\"}": {
+    "revision": "2dd5bc7e46b3e04e02f084847406c250556a38d3"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"DietrichGebert/ponytail\"}": {
+    "revision": "4b36f09c2754e7663f93afe1ee8b79b684e59356"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"DopplerHQ/mcp-server\"}": {
+    "revision": "989b827c0ff9c93cba529549c2bbed50a48a9191"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"GMGNAI/gmgn-skills\"}": {
+    "revision": "09fce2bdf267803688c398db9b19084b0f1c8e0f"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"HubSpot/agent-cli-skills\"}": {
+    "revision": "b310eb544776345b512163e1db99badf712068d0"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"Infisical/infisical-mcp-server\"}": {
+    "revision": "6baa213f06e30391b7a2ee4dba5ed2a3fcaab23c"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"Morningstar/morningstar-plugins\"}": {
+    "revision": "4c62260714b73c1b62ad143393d4a24ac02a5c50"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"NVIDIA/skills\"}": {
+    "revision": "77df7e6e2c3d0183984e589eec71739a415a0f66"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"PicsArt/gen-ai-skills\"}": {
+    "revision": "2d22bade3e8b86967ebd34c80e5d082bc7194822"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"PostHog/posthog\"}": {
+    "revision": "91bf421c3992a75773e7b2a5194978f76b57fa22"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"PrefectHQ/prefect-mcp-server\"}": {
+    "revision": "1278e5d33984b3a73b28e30a61b6cfae760c4c29"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"StarRocks/mcp-server-starrocks\"}": {
+    "revision": "c619911d1de2917bd7b1ded59b88983d97eb2751"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"Trapezohe/ghast-plugins\"}": {
+    "revision": "07e58ac030dd135aa877d41d99dc92ef1db9d909"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"WolframResearch/AgentTools\"}": {
+    "revision": "8f7e6dbcee98b75fc560bc2a7cc32241db5b7b01"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"XeroAPI/xero-mcp-server\"}": {
+    "revision": "fb4a4bb88e7095e99830314a517adae6bc58ffc2"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"Zoominfo/gtm-ai-cli\"}": {
+    "revision": "28cd3a7cbac0416c6f8adf0ffe18be6892145fc2"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"agility/mcp-server\"}": {
+    "revision": "0283c58d730c7c41e38498de3bd6a51d4ab6a476"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"aiera-inc/aiera-mcp\"}": {
+    "revision": "9fe0b8ee2c2eab96b3037da12ed3bfe7522b93d1"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"airtable/skills\"}": {
+    "revision": "812ee67f1fd3d76fb45ff8df40afaa0448602ba8"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"alpacahq/agentic\"}": {
+    "revision": "758b8c9f171e64d47f952d234ab9d60120908e0d"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"amplitude/mcp-marketplace\"}": {
+    "revision": "0ad8ebf94f346f8ec4109d73e76b04176826e8c1"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"anyproto/anytype-mcp\"}": {
+    "revision": "6317c4cd8cf6bb7d76e1bc2a2a98fba59506fb20"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"apolloio/apollo-mcp-plugin\"}": {
+    "revision": "e4fcd6fe211a20ad40f88e3778b5cd1db17b45e6"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"atlassian/atlassian-mcp-server\"}": {
+    "revision": "e7b96a35085bcfcf1f7e62368b2069caee492fa4"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"base44/skills\"}": {
+    "revision": "6d278f244ee73e8699af799aae50bc18e6d4a925"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"binance/binance-skills-hub\"}": {
+    "revision": "3e13cce63e11233006ebc6f2bbaa3a24fb5a62e3"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"blockscout/mcp-server\"}": {
+    "revision": "095ef2c03f1aa3325da0baa41c8bf29aa1bbb6e6"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"boltz-bio/boltz-api-skills\"}": {
+    "revision": "beafb3c16236347ab10fb54f78a5da49cbf7c7bb"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"brave/brave-search-mcp-server\"}": {
+    "revision": "11c2711b32429dc0e867edc9ba8de34ebd857f78"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"brighthire/brighthire-codex-plugin\"}": {
+    "revision": "d317197efb8c0bd8795199e77ff7a954eadf4eca"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"bybit-exchange/trading-mcp\"}": {
+    "revision": "e62d9c9167d852d8d9e5e303c2c20a51f52ac4a1"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"canva-sdks/canva-skills\"}": {
+    "revision": "17da9055c440c804b2926a99e9dc4c2eb060fb72"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"carta/plugins\"}": {
+    "revision": "4f79e6e6349bfd3751e2cf5ecf2effab4b70fb7d"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"catalystbyzoho/codex-plugin\"}": {
+    "revision": "0bbfb061fa9fd843a340da74a6a1d7d77e8afbca"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"cbinsights/cbi-mcp-server\"}": {
+    "revision": "778e1acb6a749852a82b101b99a701d9c9c1ce68"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"chroma-core/chroma-mcp\"}": {
+    "revision": "98ff67589bdcc31b730a5415ff9529433f949077"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"chronograph-pe/chronograph-gp-claude-plugin\"}": {
+    "revision": "35cb3d12cf4e24823c0efca4abe6f13c2fd0e5f5"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"chronograph-pe/chronograph-lp-claude-plugin\"}": {
+    "revision": "322b2d3fbd4db0a2eeed117e3b3c31522408ae6f"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"cloudflare/skills\"}": {
+    "revision": "a1a43d22585ad23bc4e51dc45dd70be030315939"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"cloudinary/mcp-servers\"}": {
+    "revision": "0bdd4f5f624ab3ff0e46cfada14c949cc1f4f040"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"coderabbitai/skills\"}": {
+    "revision": "218590c03ecb1eee32e457870d90234656d591e4"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"coinpaprika/coinpaprika-mcp\"}": {
+    "revision": "1ce885e4158dc6290b6cd7aa400d478b5417b6b3"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"coinpaprika/dexpaprika-mcp\"}": {
+    "revision": "a7614d103aaa602f6daf8624ba27878167ec84d6"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"cometchat/docs-mcp\"}": {
+    "revision": "968377e97ad11ae3d07002daf069a8547a7d9e09"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"coveo-labs/coveo-mcp-server\"}": {
+    "revision": "d93b77ee3d1a53b8547adad431e8c6355bb85f23"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"daloopa/daloopa-plugin-codex\"}": {
+    "revision": "1f112599065abb7cac3489c30f9e4bb27c68ad8e"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"datadog-labs/cursor-plugin\"}": {
+    "revision": "dde3591e9a6b78405b516965fc993b30f86baba0"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"deepnote/codex-plugin\"}": {
+    "revision": "1792c99a16db171348948dea35dda96708eafe18"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"digitalocean-labs/mcp-digitalocean\"}": {
+    "revision": "8196599b05303e16d6ef659a4ed7f1cc7992530e"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"directus/mcp\"}": {
+    "revision": "472ce5b8dd3ddda45dba2a494cc024467a601ff4"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"dovetail/dovetail-mcp\"}": {
+    "revision": "88a7389ccca718f9eff2f680ecb3f34713500866"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"dowjones/factiva-retrievalapi-demo\"}": {
+    "revision": "231615fb3369ccafd4afb6fea4d817080922e772"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"egnyte/egnyte-for-ai\"}": {
+    "revision": "79d8472a85cf220dd47bed402ac4009d623cfa47"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"expo/skills\"}": {
+    "revision": "6ec5639dbb9c75b2e5ee89ff7f0b2c1c0bae9f1f"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"factset/enterprise-sdk\"}": {
+    "revision": "30814263e324fde5c81a6b29982fc1376f1579e6"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"firecrawl/firecrawl-mcp-server\"}": {
+    "revision": "8e9582e9775c57836c38f0d30b7cc1782385b84a"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"flagship-io/mcp-server\"}": {
+    "revision": "82f4796de0c21661c3c8d9910da5d620883155a7"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"gate/gate-mcp\"}": {
+    "revision": "4cb7acfdba2c6c19bfc04d51f988492aa013af5f"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"get-convex/convex-backend\"}": {
+    "revision": "35ad56743480201746c3eeaab22e71d67dcf8784"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"github/github-mcp-server\"}": {
+    "revision": "4a307cb0dcac677c66d1df04b346a3745bcceefb"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"gleanwork/agent-plugins\"}": {
+    "revision": "4b2488ef2ea0cdaa0de830c407fb405779e53d65"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"googleads/google-ads-mcp\"}": {
+    "revision": "587b8d0f02d0c9c802ba5fce77789aaa3fc8f115"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"graphlit/graphlit-mcp-server\"}": {
+    "revision": "1b94b887ba1692f7226ebc306b9ab7a02ce8b0f4"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"growthbook/growthbook-mcp\"}": {
+    "revision": "087e7704c47206d054ca0e5869949e991e781e1f"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"heygen-com/hyperframes\"}": {
+    "revision": "6c611b3cb4e662fbcd25f8de3b423154068852de"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"heygen-com/skills\"}": {
+    "revision": "cbb4f89c91d2adb054706d7a0702557ba864a0f5"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"hostinger/api-mcp-server\"}": {
+    "revision": "76f61bfaf9a06a85328cb966afd492e9c0941908"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"huggingface/skills\"}": {
+    "revision": "b6c2970abe68217cdca8236c92c1cb82cbb1b0c7"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"immersa-co/marcopolo-plugin\"}": {
+    "revision": "113b842f35c875a2d8ab5b31eb00675e65cd307c"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"influxdata/influxdb3_mcp_server\"}": {
+    "revision": "1c8a31d383431a19e9853920c71c36227d7a0899"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"intercom/claude-plugin-external\"}": {
+    "revision": "5aa05308e97f9de68e9119a506c318568020f937"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"jina-ai/MCP\"}": {
+    "revision": "56dae92611e6c1de5898c72740c50b8b4fc4ef3f"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"jotform/mcp-server\"}": {
+    "revision": "07213a68e06e3311f82319d39e35e29f026e4438"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"kagisearch/kagimcp\"}": {
+    "revision": "750069686db0e2d8506305805f39e2c59309c9d0"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"kensho-technologies/spglobal-agent-skills\"}": {
+    "revision": "1d7d364a07d755d401b6f66d41affe71bc62a9b9"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"krakenfx/kraken-cli\"}": {
+    "revision": "981418e32c40f523628d0f359af729194fe936c7"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"larksuite/lark-openapi-mcp\"}": {
+    "revision": "21920354ec6e3966b52e89152620c5085e496b55"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"lovablelabs/mcp\"}": {
+    "revision": "d999d198eec64f4506edfa2f406dbe32ab9497cc"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"mailtrap/mailtrap-mcp\"}": {
+    "revision": "1adababb5f279037a494d7cb1263ab3bfe771f35"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"microsoft/playwright-mcp\"}": {
+    "revision": "0b105c561e9838fb4532d98804ac7da85c4bf345"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"midpage-ai/litigation-skills\"}": {
+    "revision": "a7900c82da0d76a7efdf0f771f2de55c0ae38357"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"mixpanel/ai-plugins\"}": {
+    "revision": "dad3c11dbd2b4e2cc2c521efd6e81ae7c2f1bd57"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"mixpanel/mixpanel-headless\"}": {
+    "revision": "31575414a36efdb154e21370a46ec3f15246f910"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"mondaycom/monday-claude-cowork-plugin\"}": {
+    "revision": "7be4163f6032f634811b108491715f8f025ac375"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"motherduckdb/mcp-server-motherduck\"}": {
+    "revision": "181ad176d09993b10d6aa6073810a30fe12623db"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"netlify/context-and-tools\"}": {
+    "revision": "7b7bae3041df96c61854a20459f6775b1bcc9d63"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"obra/superpowers\"}": {
+    "revision": "522986dabe61efd8bee711a6ffe30df679cf6195"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"open-dingtalk/dingtalk-mcp\"}": {
+    "revision": "12a87ec7c999945e734d9bc507ed875f11e0d339"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"prisma/mcp\"}": {
+    "revision": "3cf8f9f28ae3fa36558694672ee8202c2f08d969"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"qdrant/mcp-server-qdrant\"}": {
+    "revision": "f161fe03b3f577dfae09d999039d57f76e6ff216"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"quicknode/cli\"}": {
+    "revision": "2e59e3587b102f2e392858d3e52ae24a4d9829db"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"railsware/coupler-io-mcp-server\"}": {
+    "revision": "7d96f6c4da0fd8478aca100f91848af96d1d49f8"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"redis/mcp-redis\"}": {
+    "revision": "417c6cda0fa4b5e5fc7e9b55a2015dc5f9ae4bd6"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"remotion-dev/remotion\"}": {
+    "revision": "0105051984155e424cd72ed16858f833008e7ee3"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"replayio/plugins\"}": {
+    "revision": "e28b93519e2ce3a729f85a2affab40de8d481e1a"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"resend/resend-mcp\"}": {
+    "revision": "1da0ea36601d05ab2c2f48ca21703fa21a8ddac6"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"risingwavelabs/risingwave-mcp\"}": {
+    "revision": "9e13e95219216924ae2d0f5338e6c4bb78b6e632"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"scitedotai/scite-mcp-skill\"}": {
+    "revision": "9f3e3cd02c477e16c0a9b5c9114c9692d9a73317"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"semgrep/semgrep\"}": {
+    "revision": "b4c8eefe0266a513f5e159ea8bd9ab8a9e7f8fef"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"shutterstock/shutterstock-cli\"}": {
+    "revision": "4dc3ef8eeb3a27612f65dc4c5d03ee480c696abc"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"signnow/sn-mcp-server\"}": {
+    "revision": "3642115b5f742b804873da1ad3e14b1053578333"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"statsig-io/agent-skills\"}": {
+    "revision": "8bfd0e62685d2f2fbc6df250653ca37bfe789faa"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"stripe/ai\"}": {
+    "revision": "ddbb32594e7eddc992b49cd610ba1d63b6ce8dd0"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"supabase/agent-skills\"}": {
+    "revision": "c9be0e931b7930f7d02126d04774d904c381e7d7"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"superhuman/mcp-mail\"}": {
+    "revision": "d997b669ff6abe1869028aaabe35d81391e543d8"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"temporalio/codex-temporal-plugin\"}": {
+    "revision": "88d255ff89baa9a19dd9be7a7fc161833cb2e569"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"timescale/pg-aiguide\"}": {
+    "revision": "973ba41773a676669857252c3d84e650e66fcf4b"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"tursodatabase/turso\"}": {
+    "revision": "66a4f01b610c95259c269d14b873bbb9e3aae221"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"twilio/ai\"}": {
+    "revision": "3f16737b0ed86830773655a4889748bc4994f17f"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"upstash/redis-mcp\"}": {
+    "revision": "086cb4e05b85ef1fd5872c8ed8b0c37373492e2b"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"vantage-sh/vantage-mcp-server\"}": {
+    "revision": "a5119a319fdf4575b9fd8982ac042bff4789bc9d"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"vercel/next-devtools-mcp\"}": {
+    "revision": "1b212fcfcdcbe258fde6a1111ae75a3d522692bf"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"vercel/vercel-plugin\"}": {
+    "revision": "1129d3bd15f2bbcb5a0596c58b0e75cc7e8d03e7"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"visily-app/mcp-plugins\"}": {
+    "revision": "800a327b7b8bad0fa4dcc0081db774d61b90ce42"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"weatherapicom/weatherapi-mcp\"}": {
+    "revision": "4277e34d70182548a5e71f7aeca752c3ccd5a739"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"windsor-ai/windsor_mcp\"}": {
+    "revision": "07e2e31687f0b532502e79131d96dce9993c3307"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"wix/skills\"}": {
+    "revision": "18ebb13735734e97229607ea65e564c3fd3c7a55"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"zeriontech/zerion-ai\"}": {
+    "revision": "54fbc7a8333ccd53369f480f95aea94c34dfc311"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"zoho/zohocrm-python-sdk-8.0\"}": {
+    "revision": "1c4d4a45b726c7cc26f4cd9f0aee90f4abcb0948"
+  },
+  "{\"kind\": \"github\", \"ref\": \"HEAD\", \"repository\": \"zoom/skills\"}": {
+    "revision": "6b69d0325103d6cddd0c0880f922f9fdcf86ceb5"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@abtasty/mcp-server\"}": {
+    "version": "0.3.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@activecampaign/postmark-mcp\"}": {
+    "version": "2.1.1"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@adobe/express-developer-mcp\"}": {
+    "version": "1.0.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@angular/cli\"}": {
+    "version": "22.3.1"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@anyproto/anytype-mcp\"}": {
+    "version": "2.0.3"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@arizeai/phoenix-mcp\"}": {
+    "version": "4.3.20"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@azure/mcp\"}": {
+    "version": "3.0.3"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@bitget-ai/bitget-agent-mcp\"}": {
+    "version": "3.3.1"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@brave/brave-search-mcp-server\"}": {
+    "version": "2.2.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@configcat/mcp-server\"}": {
+    "version": "0.2.1"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@contentstack/mcp\"}": {
+    "version": "0.9.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@covalenthq/goldrush-mcp-server\"}": {
+    "version": "3.0.9"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@directus/content-mcp\"}": {
+    "version": "0.1.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@dopplerhq/mcp-server\"}": {
+    "version": "1.0.5"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@drawio/mcp\"}": {
+    "version": "1.14.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@growthbook/mcp\"}": {
+    "version": "2.2.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@helicone/mcp\"}": {
+    "version": "0.1.6"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@infisical/mcp\"}": {
+    "version": "0.1.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@influxdata/influxdb3-mcp-server\"}": {
+    "version": "2.1.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@kontent-ai/mcp-server\"}": {
+    "version": "0.39.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@larksuiteoapi/lark-mcp\"}": {
+    "version": "0.5.1"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@mailgun/mcp-server\"}": {
+    "version": "2.4.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@moralisweb3/api-mcp-server\"}": {
+    "version": "1.8.2"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@okx_ai/okx-trade-mcp\"}": {
+    "version": "1.5.2"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@perplexity-ai/mcp-server\"}": {
+    "version": "1.5.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@phantom/mcp-server\"}": {
+    "version": "1.2.14"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@pinecone-database/mcp\"}": {
+    "version": "0.4.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@playwright/mcp\"}": {
+    "version": "0.0.87"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@questdb/mcp-server-questdb\"}": {
+    "version": "0.6.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@rollbar/mcp-server\"}": {
+    "version": "0.9.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@sei-js/mcp-server\"}": {
+    "version": "1.0.2"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@togglhq/mcp\"}": {
+    "version": "1.15.2"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@uniformdev/uniform-mcp\"}": {
+    "version": "20.63.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@unleash/mcp\"}": {
+    "version": "0.7.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@upstash/redis-mcp\"}": {
+    "version": "0.2.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@vonage/vonage-mcp-server-api-bindings\"}": {
+    "version": "1.5.1"
+  },
+  "{\"kind\": \"npm\", \"package\": \"@xeroapi/xero-mcp-server\"}": {
+    "version": "0.0.18"
+  },
+  "{\"kind\": \"npm\", \"package\": \"bybit-official-trading-server\"}": {
+    "version": "2.2.1"
+  },
+  "{\"kind\": \"npm\", \"package\": \"chrome-devtools-mcp\"}": {
+    "version": "1.16.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"convex\"}": {
+    "version": "1.51.2"
+  },
+  "{\"kind\": \"npm\", \"package\": \"dingtalk-mcp\"}": {
+    "version": "1.1.21"
+  },
+  "{\"kind\": \"npm\", \"package\": \"firebase-tools\"}": {
+    "version": "15.39.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"graphlit-mcp-server\"}": {
+    "version": "1.0.20260112001"
+  },
+  "{\"kind\": \"npm\", \"package\": \"helius-mcp\"}": {
+    "version": "3.1.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"mcp-mailtrap\"}": {
+    "version": "0.13.2"
+  },
+  "{\"kind\": \"npm\", \"package\": \"mcp-remote\"}": {
+    "version": "0.18.3"
+  },
+  "{\"kind\": \"npm\", \"package\": \"mongodb-mcp-server\"}": {
+    "version": "3.5.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"next-devtools-mcp\"}": {
+    "version": "0.4.2"
+  },
+  "{\"kind\": \"npm\", \"package\": \"snyk\"}": {
+    "version": "1.1309.1"
+  },
+  "{\"kind\": \"npm\", \"package\": \"suprsend\"}": {
+    "version": "1.2.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"weatherapi-mcp\"}": {
+    "version": "1.0.0"
+  },
+  "{\"kind\": \"npm\", \"package\": \"writer-sdk-mcp\"}": {
+    "version": "3.0.0"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"analytics-mcp\"}": {
+    "version": "1.1.1"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"cartesia-mcp\"}": {
+    "version": "1.14.2"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"chroma-mcp\"}": {
+    "version": "0.2.6"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"cobo-agentic-wallet\"}": {
+    "version": "0.1.40"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"couchbase-mcp-server\"}": {
+    "version": "1.1.1"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"fastmcp\"}": {
+    "version": "4.2.9"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"mcp\"}": {
+    "version": "2.3.0"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"mcp-grafana\"}": {
+    "version": "2.7.0"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"mcp-server-qdrant\"}": {
+    "version": "0.8.1"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"mcp-server-starrocks\"}": {
+    "version": "0.4.0"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"meilisearch-mcp\"}": {
+    "version": "0.7.0"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"redis-mcp-server\"}": {
+    "version": "0.5.1"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"semgrep\"}": {
+    "version": "1.189.0"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"singlestore-mcp-server\"}": {
+    "version": "0.4.19"
+  },
+  "{\"kind\": \"pypi\", \"package\": \"zilliz-mcp-server\"}": {
+    "version": "1.0.1"
+  }
+}
